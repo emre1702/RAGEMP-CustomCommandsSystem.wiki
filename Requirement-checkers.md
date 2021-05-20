@@ -44,7 +44,8 @@ class SupporterCommands
 
     [CustomCommand("spectate")]
     void Spectate(Player player, Player target) { }
-}```
+}
+```
 
 ### Example (method)
 ```csharp
@@ -57,4 +58,5 @@ class AllCommands
     [CustomCommand("ban")]
     [NeedAdminLevelChecker(2)]
     void Ban(Player player, Player target, int time) { }
-}```
+}
+```
